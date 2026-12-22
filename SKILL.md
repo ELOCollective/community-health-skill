@@ -47,30 +47,32 @@ Compute these in roughly this order. Each one answers a question the member coun
 
 Use these as priors, then compare. "Median" means median across the communities measured, so a given community can sit far from it.
 
-### Published method (sample and window published)
+### Measured patterns
+
+Sample sizes are rounded. Newcomer posting figures were corrected on 22 December 2026: an earlier version relied on one incomplete record and put them too low. They are still probably slight undercounts.
 
 | Pattern | Finding |
 |---|---|
-| Rooms | In 28 communities with 1,000+ readable messages in 30 days, the top three channels hold a median 82.7% of messages, and 25 of 28 are above 50%. With 30+ active channels, the top three still hold a median 65.9%. |
-| First message | About 1 in 10 new joiners ever post. Of those, half do so within about 3 minutes of joining. After a week, almost nobody starts (0.02%). |
+| Rooms | In more than 25 communities with 1,000+ readable messages in 30 days, the top three channels hold a median 83% of messages, and about 9 in 10 communities are above 50%. With 30+ active channels, the top three still hold a median 66%. |
+| First message | About 1 in 6 new joiners are seen to post within 30 days. Of those, about 7 in 10 do so on the day they join, many within minutes. Fewer than 1 in 10 are first seen posting after the first week. |
 | Early exit | Of everyone who leaves, 40% go within 10 minutes and 56% within a day. |
-| Silent newcomers | In a 60,503-join cohort across 28 communities (1 Sep to 9 Nov 2026, each followed 30 days), 12.7% posted within 30 days, and 73.4% stayed a month without posting. In 21 of the 28 communities, under 20% posted. 15.7% left within 30 days, and 52% of those left within 10 minutes. |
-| Concentration in members | Across 30 communities and 823,164 members, 2.4% posted in 30 days (median community 1.3%). The top 1% of members wrote a median 91.7% of messages (moderate confidence). |
-| Silent and fading rooms | In 28 communities, 24% of open text and forum channels (129 of 539) had no message in 30 days. Of channels active in 30 days, 16% had none in the last 7. Counting read-only channels pushes the silent share to 40%, which overstates it. |
-| Voice starts late | Of newcomers who enter voice in their first 30 days, 21.2% do it for the first time after day 7. For first messages in the same communities it is 0.02%. |
-| Voice-only | Of newcomers who do anything in month one, about 1 in 9 shows up in voice and never posts. Two thirds of newcomers who use voice never type a word. |
-| Round trips | 11.7% of leave events are followed by a rejoin (2,857 of 24,318). Of people who return exactly once, 51.7% are back within a day, median gap 21.3 hours. |
+| Silent newcomers | In a cohort of about 60,000 joins across more than 25 communities (1 Sep to 9 Nov 2026, each followed 30 days), about 16% were seen to post within 30 days, and about 70% stayed a month with no post on record. In about two thirds of the communities, under 20% posted. About 16% left within 30 days, and about half of those left within 10 minutes. |
+| Concentration in members | Across about 30 communities and more than 800,000 members, 2.4% posted in 30 days (median community 1.3%). The top 1% of members wrote a median 92% of messages (moderate confidence). |
+| Silent and fading rooms | In more than 25 communities, 24% of open text and forum channels had no message in 30 days. Of channels active in 30 days, 16% had none in the last 7. Counting read-only channels pushes the silent share to 40%, which overstates it. |
+| Voice starts late | Of newcomers who enter voice in their first 30 days, about 21% do it for the first time after day 7. First posts come earlier: fewer than 1 in 10 are first seen after the first week. |
+| Voice-only | Of newcomers who do anything in month one, about 1 in 9 shows up in voice and never posts. Just over half of newcomers who use voice (about 55%) have no post on record. |
+| Round trips | About 12% of leave events are followed by a rejoin. Of people who return exactly once, about half are back within a day, median gap 21.3 hours. |
 | Voice has no clock | Five minutes into a voice session, people have about an hour left on average, and the same holds at one and two hours in. |
 | Screen share | Fewer than 1 in 100 voice sessions carry a screen share or camera, but they last a median 67 minutes against 3 for the rest. |
-| Inviters | In nine communities, the top 1% of inviters brought 83% of invited joins and the top 10% brought 98%. |
-| New accounts | About 1 in 12 joiners has an account under a week old. They post at 3.8% against 9.4% for everyone else. |
+| Inviters | In a small sample of communities, the top 1% of inviters brought 83% of invited joins and the top 10% brought 98%. |
+| New accounts | About 1 in 14 joiners has an account under a week old. About 10% of them are seen to post within 30 days, against 16% for everyone else. |
 | Size | Doubling a community adds about 54% more weekly posters, well short of double. |
 
-### Newly measured on Lumen (December 2026, not yet published elsewhere)
+### Newly measured on Lumen (December 2026)
 
 | Pattern | Finding |
 |---|---|
-| Early activity predicts staying active | Joiners from 1 Sep to 9 Nov 2026 in 28 communities (60,633 people, one join per person, accounts with 4+ join rows removed, communities with 50+ joins). Active means any message or voice minute. Of those active in their first 3 days (about 1 in 10 joiners), a median 12.8% were active again 14 to 30 days after joining, against a median 1.1% of those silent early. The early group had the higher rate in 21 of the 22 communities with 20+ early-active joiners. About 58% of everyone active in days 14 to 30 had already been active in days 0 to 3. Association, not cause: people who show up early may simply be the ones who would have stayed. |
+| Early activity predicts staying active | Joiners from 1 Sep to 9 Nov 2026 in more than 25 communities (about 60,000 people, one join per person, accounts with 4+ join rows removed, communities with 50+ joins). Active means any message or voice minute. Of those active in their first 3 days (about 1 in 10 joiners), a median 12.8% were active again 14 to 30 days after joining, against a median 1.1% of those silent early. The early group had the higher rate in almost every community with 20+ early-active joiners. About 58% of everyone active in days 14 to 30 had already been active in days 0 to 3. Association, not cause: people who show up early may simply be the ones who would have stayed. |
 
 ### Directional (published, full method still being written up)
 
@@ -81,10 +83,10 @@ Use these as hypotheses to check, and label them as such when you report them. I
 - Qualitative: showing up again by day 3 and by day 30 predicts who stays better than anything else measured.
 - Qualitative: a drop in activity among quiet members shows up before they leave, while headcount looks fine.
 - Qualitative: a warning before a ban works better and feels fairer than a hammer. Moderators who quit cite workload and team conflict.
-- Negativity is rare and does not forecast exits. In 176,884 classified messages across 25 communities, 1.46% were negative or toxic, the most negative room was usually the busiest room, and weekly negative share had no usable link to next-week leaves (within-community correlation -0.10). The classifier is unvalidated, so treat this as a null result, not proof.
-- Communities with Discord's onboarding flow switched on show a higher share of members posting in 30 days (median 1.47% against 0.53%, 31 communities). The direction held in all three size bands, but the groups are small and communities that configure onboarding probably differ in other ways. Test it, do not assume it.
-- Having a community manager role or running events showed no lift in the share of members posting (medians 1.25% with a manager role against 1.53% without, 1.19% against 1.36% for events, same 31 communities). Read this as "nothing visible at this sample size", not as proof they do not matter.
-- An English-only moderation tool can miss most hostile messages in other languages (it missed 67 of 68 hostile Arabic messages in one community).
+- Negativity is rare and does not forecast exits. In more than 175,000 classified messages across more than 20 communities, about 1.5% were negative or toxic, the most negative room was usually the busiest room, and weekly negative share had no usable link to next-week leaves (within-community correlation -0.10). The classifier is unvalidated, so treat this as a null result, not proof.
+- Communities with Discord's onboarding flow switched on show a higher share of members posting in 30 days (median 1.5% against 0.5%, about 30 communities). The direction held in all three size bands, but the groups are small and communities that configure onboarding probably differ in other ways. Test it, do not assume it.
+- Having a community manager role or running events showed no lift in the share of members posting (medians 1.25% with a manager role against 1.53% without, 1.19% against 1.36% for events, same communities). Read this as "nothing visible at this sample size", not as proof they do not matter.
+- An English-only moderation tool can miss most hostile messages in other languages. In one test it missed nearly all the hostile Arabic messages.
 - Qualitative: in esports, engagement tracks how a community is run, with size and age mattering little, and a club's most engaged fans often gather in spaces the club does not run.
 
 ## 5. How to avoid misreading the numbers
@@ -105,7 +107,7 @@ Every finding you report must end in a concrete next step, with an owner and a w
 
 | If you see | Try |
 |---|---|
-| Low newcomer activation, most first posts within minutes | Fix the first 10 minutes: a clear welcome in the room newcomers land in, one easy question to answer, and a visible human reply fast. After a week, do not expect organic starts. |
+| Low newcomer activation, most first posts within minutes | Fix the first 10 minutes: a clear welcome in the room newcomers land in, one easy question to answer, and a visible human reply fast. Most first posts come in the first week, so put the effort there. |
 | Many exits inside 10 minutes | Look at the gate (verification, rules wall, unclear invite promise) before blaming the community. |
 | Three channels hold 80%+ of talk | Put announcements, onboarding and events where the talk already is. Merge or archive rooms that never fill. Do not add more channels to fix quiet. |
 | Voice-only members | Add voice activity to your measures, and give voice-first people a way in that does not require typing (events, roles, prompts in the voice text channel). Do not judge them as lurkers. |
